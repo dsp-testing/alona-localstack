@@ -151,7 +151,7 @@ docutils==0.16
     # via awscli
 events==0.5
     # via opensearch-py
-filelock==3.16.0
+filelock==4.3.0
     # via virtualenv
 graphql-core==3.2.4
     # via moto-ext
